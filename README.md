@@ -7,7 +7,7 @@ O objetivo do MVP é analisar o perfil dos acidentes registrados nas rodovias fe
 
 O MVP foi desenvolvido em linguagem Python, no ambiente [Google Colab](https://colab.research.google.com/), seguindo o modelo proposto pelo corpo docente, conectado ao [GitHub](https://github.com/).
 
-O notebook [MVP_PUC_Análise_de_Dados_e_Boas_Práticas.ipynb](https://github.com/crisceia/mvp-puc-analisededados/blob/main/MVP_PUC_An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas.ipynb) corresponde ao entregável do projeto, estruturado da seguinte forma:
+O notebook [MVP_PUC_Análise_de_Dados_e_Boas_Práticas](https://github.com/crisceia/mvp-puc-analisededados/blob/main/MVP_PUC_An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas.ipynb) corresponde ao entregável do projeto, estruturado da seguinte forma:
 
 1. **Problemas e perguntas:** apresenta o contexto, o objetivo do MVP, as hipóteses que orientam as análises e as delimitações do projeto;
 2. **Fonte e significado dos dados**: descreve a origem dos dados, os arquivos utilizados, o processo de obtenção e o dicionário das variáveis;
